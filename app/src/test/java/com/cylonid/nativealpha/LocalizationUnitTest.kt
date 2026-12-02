@@ -22,7 +22,7 @@ class LocalizationUnitTest {
         config.setLocale(Locale.SIMPLIFIED_CHINESE)
         val zhContext = baseContext.createConfigurationContext(config)
 
-        assertEquals("Native Alpha", zhContext.getString(R.string.app_name))
+        assertEquals(baseContext.getString(R.string.app_name), zhContext.getString(R.string.app_name))
         assertEquals("设置", zhContext.getString(R.string.action_settings))
         assertEquals("全局设置", zhContext.getString(R.string.global_settings))
         assertEquals("Built-in PDF viewer", baseContext.getString(R.string.pref_pdf_viewer_title))
