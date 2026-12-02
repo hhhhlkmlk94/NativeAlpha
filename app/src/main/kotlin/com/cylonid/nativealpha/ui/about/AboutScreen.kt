@@ -232,7 +232,7 @@ fun AboutScreen(
             RoundedCardContainer(modifier = Modifier.fillMaxWidth()) {
                 SettingsActionItem(
                     title = stringResource(R.string.whats_new),
-                    description = "Version v${BuildConfig.VERSION_NAME}",
+                    description = stringResource(R.string.about_version_desc, BuildConfig.VERSION_NAME),
                     icon = Icons.Rounded.AutoAwesome,
                     trailingIcon = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
                     onClick = { showReleaseNotesSheet = true },
@@ -261,7 +261,7 @@ fun AboutScreen(
                 if (BuildConfig.FLAVOR != "extended") {
                     SettingsActionItem(
                         title = "Google Play",
-                        description = "Native Alpha Plus (Support original dev)",
+                        description = stringResource(R.string.about_plus_support_desc),
                         icon = Icons.Rounded.ShoppingBag,
                         trailingIcon = Icons.AutoMirrored.Rounded.OpenInNew,
                         onClick = {
@@ -335,7 +335,7 @@ fun AboutScreen(
             RoundedCardContainer(modifier = Modifier.fillMaxWidth()) {
                 SettingsActionItem(
                     title = stringResource(R.string.eula_title),
-                    description = "End User License Agreement",
+                    description = stringResource(R.string.eula_title),
                     icon = Icons.Rounded.Gavel,
                     trailingIcon = Icons.AutoMirrored.Rounded.KeyboardArrowRight,
                     onClick = { showEulaDialog = true },
